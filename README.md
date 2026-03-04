@@ -1,1 +1,1 @@
-# mp3project.github.io
+# EEC 172 Final Project: MP3 Player
